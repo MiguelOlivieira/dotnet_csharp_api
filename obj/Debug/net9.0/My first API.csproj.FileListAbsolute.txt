@@ -1,0 +1,36 @@
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/appsettings.Development.json
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/appsettings.json
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/appsettings.Production.json
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/My first API.staticwebassets.endpoints.json
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/My first API
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/My first API.deps.json
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/My first API.runtimeconfig.json
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/My first API.dll
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/My first API.pdb
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/kyrolts/programacao/csharp/My first API/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/My first API.csproj.AssemblyReference.cache
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/My first API.GeneratedMSBuildEditorConfig.editorconfig
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/My first API.AssemblyInfoInputs.cache
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/My first API.AssemblyInfo.cs
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/My first API.csproj.CoreCompileInputs.cache
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/My first API.MvcApplicationPartsAssemblyInfo.cs
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/My first API.MvcApplicationPartsAssemblyInfo.cache
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/scopedcss/bundle/My first API.styles.css
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/staticwebassets.build.json
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/staticwebassets.development.json
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/staticwebassets/msbuild.My first API.Microsoft.AspNetCore.StaticWebAssets.props
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/staticwebassets/msbuild.My first API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/staticwebassets/msbuild.build.My first API.props
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.My first API.props
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.My first API.props
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/staticwebassets.pack.json
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/My first.C798E5F5.Up2Date
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/My first API.dll
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/refint/My first API.dll
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/My first API.pdb
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/My first API.genruntimeconfig.cache
+/home/kyrolts/programacao/csharp/My first API/obj/Debug/net9.0/ref/My first API.dll

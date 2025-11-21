@@ -1,0 +1,9 @@
+namespace dotnet_API
+{
+    public class ResponseRegisteredUserJson
+    {
+        public int Id {get; set;}
+
+        public string Name {get; set;} = string.Empty;
+    }
+}

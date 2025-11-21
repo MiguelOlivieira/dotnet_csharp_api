@@ -60,5 +60,26 @@ namespace dotnet_API
             return NoContent();
         }
 
+        
+        [HttpGet]
+        [ProducesResponseType(typeof(User), StatusCodes.Status200OK)]
+        public IActionResult GetAllUsers()
+        {
+
+            var response = new List<User>()
+            {
+                new User {Id= 1, Idade=20, Name="Matheus"},
+                new User {Id=2, Idade=92, Name="Roberto"},
+            };
+                 return Ok(response);
+        } 
+
+        [HttpPut("Change-password")]
+        [ProducesResponseType(StatusCodes.Status204NoContent)]
+        public IActionResult ChangeUserPassword([FromBody] ChangeUserPasswordRequestJson request)
+        {
+            return NoContent();
+        }
+        }
+
     }
-}
